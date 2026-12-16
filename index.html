@@ -8,6 +8,9 @@
   <link rel="stylesheet" href="tutorial.css">
 </head>
 <body>
+  <div class="start-overlay" id="start-overlay" role="dialog" aria-modal="true" aria-labelledby="start-title">
+    <div class="start-card"><span class="start-icon">◉</span><span class="eyebrow blue">TUTORIAL INTERATIVO</span><h2 id="start-title">Aprenda operando</h2><p>As telas serão demonstradas com cursor, cliques e locução feminina em português brasileiro.</p><button class="button primary start-button" id="start-button" type="button">▶ Iniciar tutorial com áudio</button><small>O navegador exige um clique inicial para autorizar a reprodução da voz.</small></div>
+  </div>
   <main class="tutorial-app">
     <section class="visual" aria-label="Visualização 3D">
       <div class="visual-top"><div><span class="eyebrow">SUPORTE AO OPERADOR</span><h1>Mapa 3D da Caixinha</h1></div><a class="back-link" href="#" onclick="window.close();return false">Fechar</a></div>
@@ -21,7 +24,7 @@
       <div class="tip"><strong>O que observar</strong><span id="tip"></span></div>
       <div id="dots" class="dots" aria-label="Etapas do tutorial"></div>
       <div class="navigation"><button id="prev" class="button secondary" type="button">← Voltar</button><button id="next" class="button primary" type="button">Próximo →</button></div>
-      <p class="shortcuts">Use ← → para navegar · Esc para fechar · Pausar controla a animação e a voz.</p>
+      <p class="shortcuts">Use ← → para navegar · Esc para fechar · Pausar controla a animação e a voz. <span id="audio-status">Áudio aguardando início</span></p>
     </section>
   </main>
   <script src="tutorial.js"></script>
