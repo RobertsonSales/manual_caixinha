@@ -9,7 +9,7 @@
 </head>
 <body>
   <div class="start-overlay" id="start-overlay" role="dialog" aria-modal="true" aria-labelledby="start-title">
-    <div class="start-card"><span class="start-icon">◉</span><span class="eyebrow blue">TUTORIAL INTERATIVO</span><h2 id="start-title">Aprenda operando</h2><p>As telas serão demonstradas com cursor, cliques e locução feminina em português brasileiro.</p><button class="button primary start-button" id="start-button" type="button">▶ Iniciar tutorial com áudio</button><small>O navegador exige um clique inicial para autorizar a reprodução da voz.</small></div>
+    <div class="start-card"><span class="start-icon">◉</span><span class="eyebrow blue">TUTORIAL INTERATIVO</span><h2 id="start-title">Aprenda operando</h2><p>As telas serão demonstradas com cursor, cliques e locução feminina em português brasileiro.</p><button class="button primary start-button" id="start-button" type="button" onclick="window.startTutorial && window.startTutorial()">▶ Iniciar tutorial com áudio</button><small>O navegador exige um clique inicial para autorizar a reprodução da voz.</small></div>
   </div>
   <main class="tutorial-app">
     <section class="visual" aria-label="Visualização 3D">
