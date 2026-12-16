@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tutorial 3D guiado da Caixinha Colaborativa">
+  <title>Guia 3D | Caixinha Colaborativa</title>
+  <link rel="stylesheet" href="tutorial.css">
+</head>
+<body>
+  <div class="start-overlay" id="start-overlay" role="dialog" aria-modal="true" aria-labelledby="start-title">
+    <div class="start-card"><span class="start-icon">◉</span><span class="eyebrow blue">TUTORIAL INTERATIVO</span><h2 id="start-title">Aprenda operando</h2><p>As telas serão demonstradas com cursor, cliques e locução feminina em português brasileiro.</p><button class="button primary start-button" id="start-button" type="button">▶ Iniciar tutorial com áudio</button><small>O navegador exige um clique inicial para autorizar a reprodução da voz.</small></div>
+  </div>
+  <main class="tutorial-app">
+    <section class="visual" aria-label="Visualização 3D">
+      <div class="visual-top"><div><span class="eyebrow">SUPORTE AO OPERADOR</span><h1>Mapa 3D da Caixinha</h1></div><a class="back-link" href="#" onclick="window.close();return false">Fechar</a></div>
+      <div class="stage"><div class="orbit" id="orbit"><div class="ring ring-a"></div><div class="ring ring-b"></div><div class="dashboard-3d"><i></i><b></b><em></em></div><div class="float-card card-a"><strong>7</strong><span>módulos</span></div><div class="float-card card-b"><strong>100%</strong><span>rastreável</span></div><div class="float-card card-c"><strong>Sheets</strong><span>fonte única</span></div></div><div class="simulator" id="simulator" aria-label="Tela simulada da funcionalidade"><div class="sim-screen" id="sim-screen"></div><div class="sim-callout" id="sim-callout">Clique simulado</div><div class="sim-pointer" id="sim-pointer"></div></div></div>
+      <div class="visual-copy"><strong id="visual-label">Visão geral do painel</strong><span id="visual-copy">Explore as funções principais e secundárias usando as setas.</span></div>
+      <div class="progress-row"><div class="progress"><span id="progress-bar"></span></div><span id="counter">1/8</span><button id="motion" class="small-btn" type="button">Ⅱ Pausar</button></div>
+    </section>
+    <section class="content" aria-live="polite">
+      <span class="eyebrow blue">GUIA RÁPIDO · 8 ETAPAS</span>
+      <h2 id="title">Comece pelo dashboard</h2><p id="description"></p>
+      <div class="tip"><strong>O que observar</strong><span id="tip"></span></div>
+      <div id="dots" class="dots" aria-label="Etapas do tutorial"></div>
+      <div class="navigation"><button id="prev" class="button secondary" type="button">← Voltar</button><button id="next" class="button primary" type="button">Próximo →</button></div>
+      <p class="shortcuts">Use ← → para navegar · Esc para fechar · Pausar controla a animação e a voz. <span id="audio-status">Áudio aguardando início</span></p>
+    </section>
+  </main>
+  <script src="tutorial.js"></script>
+</body>
+</html>
