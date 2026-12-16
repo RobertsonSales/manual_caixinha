@@ -2,7 +2,7 @@
 
 Tutorial independente da Caixinha Colaborativa, com animação 3D em CSS, locução feminina em português brasileiro e simulações de cliques sincronizadas com cada etapa.
 
-Durante a locução, o cursor percorre uma miniatura da aplicação, destaca a funcionalidade correspondente, simula o clique e exibe estados de preenchimento, confirmação e sincronização. A simulação é visual e não altera dados reais.
+Durante a locução, o tutorial exibe uma réplica ampla da tela operacional correspondente — dashboard, matriz de aportes, formulário de empréstimo, CDB, rateio, participantes, configuração Master ou Google Sheets. O cursor percorre os controles, destaca a funcionalidade, simula o clique e exibe estados de preenchimento, confirmação e sincronização. A simulação é visual e não altera dados reais.
 
 ## Publicar no GitHub e Vercel
 
