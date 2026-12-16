@@ -1,6 +1,8 @@
 # Caixinha Tutorial 3D
 
-Tutorial independente da Caixinha Colaborativa, com animação 3D em CSS e locução feminina em português brasileiro.
+Tutorial independente da Caixinha Colaborativa, com animação 3D em CSS, locução feminina em português brasileiro e simulações de cliques sincronizadas com cada etapa.
+
+Durante a locução, o cursor percorre uma miniatura da aplicação, destaca a funcionalidade correspondente, simula o clique e exibe estados de preenchimento, confirmação e sincronização. A simulação é visual e não altera dados reais.
 
 ## Publicar no GitHub e Vercel
 
